@@ -1,0 +1,1 @@
+Gorum is a lightweight forum software written in Go and Angular developed by [Lennart Heinrich](https://github.com/ltheinrich).
