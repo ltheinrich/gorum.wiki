@@ -71,3 +71,5 @@ Maybe you want to do some configuration. You can copy relevant options or the wh
 
 **Tip**: Restart Gorum after reconfiguring.
 > systemctl restart gorum.service
+
+If you have questions, let me know by opening an [Issue](https://github.com/ltheinrich/gorum/issues/new).
