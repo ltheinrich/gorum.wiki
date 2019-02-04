@@ -61,7 +61,13 @@ Maybe you want to do some configuration. You can copy relevant options or the wh
   "public": {
     "title": "Gorum",
     "description": "Lightweight forum software written in Go and Angular",
-    "language": "de"
+    "language": "de",
+    "legalTerms": "/"
+  },
+  "limit": {
+    "avatar": "1000000",
+    "thread": "1000000",
+    "post": "1000000"
   }
 }
 ```
