@@ -21,8 +21,8 @@ And put in there the following code.
 #!/bin/bash
 
 echo -e "\nGetting new versions..."
-GORUM_VERSION=$(curl -sL "https://api.github.com/repos/ltheinrich/gorum/releases/latest" | grep -E "https.*gorum.asc" | cut -d '"' -f 4 | cut -d '/' -f 8 | sed 's/v//g')
-CLIG_VERSION=$(curl -sL "https://api.github.com/repos/ltheinrich/clig/releases/latest" | grep -E "https.*clig.asc" | cut -d '"' -f 4 | cut -d '/' -f 8 | sed 's/v//g')
+GORUM_VERSION=v$(curl -sL "https://api.github.com/repos/ltheinrich/gorum/releases/latest" | grep -E "https.*gorum.asc" | cut -d '"' -f 4 | cut -d '/' -f 8 | sed 's/v//g')
+CLIG_VERSION=v$(curl -sL "https://api.github.com/repos/ltheinrich/clig/releases/latest" | grep -E "https.*clig.asc" | cut -d '"' -f 4 | cut -d '/' -f 8 | sed 's/v//g')
 
 echo -e "\nDeleting old files..."
 rm -f gorum; rm -f gorum.asc
