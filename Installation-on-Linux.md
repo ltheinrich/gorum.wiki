@@ -42,7 +42,7 @@ Maybe you want to do some configuration. You can copy relevant options or the wh
 ```
 {
   "postgresql": {
-    "host": "::1",
+    "host": "localhost",
     "port": "5432",
     "ssl": "disable",
     "database": "gorum",
@@ -53,10 +53,12 @@ Maybe you want to do some configuration. You can copy relevant options or the wh
     "address": ":1813",
     "certificate": "",
     "key": "",
-    "captcha": "true"
+    "captcha": "true",
+    "tls13": "false"
   },
   "data": {
-    "avatar": "data/avatar"
+    "avatar": "data/avatar",
+    "page": "data/page"
   },
   "public": {
     "title": "Gorum",
@@ -67,7 +69,8 @@ Maybe you want to do some configuration. You can copy relevant options or the wh
   "limit": {
     "avatar": "1000000",
     "thread": "1000000",
-    "post": "1000000"
+    "post": "1000000",
+    "tokens": "10"
   }
 }
 ```
