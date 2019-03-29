@@ -8,7 +8,7 @@ Requirements:
 > cd /home/gorum/ && su gorum
 
 First to verify the binary add the GPG key
-> gpg --keyserver keyserver.ubuntu.com --recv-key b9c60a8219c0b44f && gpg --edit-key b9c60a8219c0b44f
+> gpg --keyserver keyserver.ubuntu.com --recv-key 918A83726599CF7A && gpg --edit-key 918A83726599CF7A
 
 Now set the trust level by typing in `trust` and enter, set it to 3 (or more if you want to).
 Finally quit by typing `quit` and enter.
