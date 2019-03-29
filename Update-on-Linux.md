@@ -10,6 +10,9 @@ Requirements:
 First to verify the binary add the GPG key
 > gpg --keyserver keyserver.ubuntu.com --recv-key 918A83726599CF7A && gpg --edit-key 918A83726599CF7A
 
+_Maybe you need to install dirmngr first_
+> sudo apt install dirmngr
+
 Now set the trust level by typing in `trust` and enter, set it to 3 (or more if you want to).
 Finally quit by typing `quit` and enter.
 
