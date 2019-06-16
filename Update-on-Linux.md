@@ -8,12 +8,12 @@ Requirements:
 > cd /home/gorum/ && su gorum
 
 First to verify the binary add the GPG key
-> gpg --keyserver keyserver.ubuntu.com --recv-key 918A83726599CF7A && gpg --edit-key 918A83726599CF7A
+> gpg --keyserver keyserver.ubuntu.com --recv-key 3492CF41B180F9A3E936F21F162BF905EF2EF962 && gpg --edit-key 3492CF41B180F9A3E936F21F162BF905EF2EF962
 
 _Maybe you need to install dirmngr first_
 > sudo apt install dirmngr
 
-Now set the trust level by typing in `trust` and enter, set it to 3 (or more if you want to).
+Now set the trust level by typing in `trust` and enter, set it to 3 (or higher if you want to/trust me).
 Finally quit by typing `quit` and enter.
 
 Then you need to create an executable update script, let the name be `update-gorum.sh`
