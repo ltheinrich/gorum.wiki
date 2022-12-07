@@ -4,4 +4,4 @@ To create a custom footer you only need to put a `footer.html` file in your Goru
 Finally restart Gorum.
 > systemctl restart gorum
 
-**Tip:** Placeholders are ${users} for registered users, ${threads} for threads, ${posts} for posts.
+**Tip:** Placeholders are `${users}` for registered users, `${threads}` for threads, `${posts}` for posts.
